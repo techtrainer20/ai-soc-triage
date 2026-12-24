@@ -59,7 +59,7 @@ cp .env.example .env
 Edit `.env`:
 ```dotenv
 GROQ_API_KEY=gsk_your_actual_key_here
-GROQ_MODEL=llama-3.3-70b-versatile
+GROQ_MODEL=openai/gpt-oss-120b
 ```
 
 ### 4. Run the SOC Triage CLI
@@ -75,11 +75,11 @@ python soc_triage.py
 | :--- | :--- | :--- | :--- |
 | `--csv` | `str` | `soc_logs.csv` | Path to the input SOC network log CSV file. |
 | `--contamination` | `float` | `0.38` | Expected proportion of anomalies for `IsolationForest` (`0.0 < value <= 0.5`). |
-| `--model` | `str` | `GROQ_MODEL` env var (`llama-3.3-70b-versatile`) | Groq model ID to use for Tier-1 SOC triage. |
+| `--model` | `str` | `GROQ_MODEL` env var (`openai/gpt-oss-120b`) | Groq model ID to use for Tier-1 SOC triage. |
 
 Example with custom flags:
 ```bash
-python soc_triage.py --csv soc_logs.csv --contamination 0.38 --model llama-3.3-70b-versatile
+python soc_triage.py --csv soc_logs.csv --contamination 0.38 --model openai/gpt-oss-120b
 ```
 
 ---
