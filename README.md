@@ -86,6 +86,8 @@ python soc_triage.py --csv soc_logs.csv --contamination 0.38 --model openai/gpt-
 
 ## Student Lab Challenges
 
+> **Full Step-by-Step Student Guide:** See [LAB_MANUAL.md](./LAB_MANUAL.md) for the complete classroom lab manual, reflection questions, troubleshooting table, and 100-point grading rubric.
+
 ### Challenge 1: Baseline Run
 1. Run `python soc_triage.py` with the default settings (`--contamination 0.38`).
 2. Observe which 3 nighttime IPs (`10.0.1.15`, `10.0.1.88`, `10.0.1.99`) are flagged by `IsolationForest`.
