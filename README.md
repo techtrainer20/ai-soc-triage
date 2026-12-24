@@ -6,6 +6,12 @@ A hands-on, student-ready Security Operations Center (SOC) triage pipeline that 
 
 ---
 
+## Demo Output
+
+![AI-Based SOC Triage CLI Output](./assets/soc-triage-demo.svg)
+
+---
+
 ## Architecture
 
 ```mermaid
