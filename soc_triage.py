@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 AI-Based SOC Triage CLI Tool
+Author: techtrainer20 (https://github.com/techtrainer20)
 
 Pipeline:
 1. Load network telemetry from a CSV log file.
